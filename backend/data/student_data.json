@@ -1,0 +1,84 @@
+{
+  "students": [
+    {
+      "id": "101",
+      "name": "Rahul Sharma",
+      "attendance": 68,
+      "marks": 72,
+      "pending_tasks": ["Math Assignment", "Physics Lab"],
+      "behavior": "Less active in class"
+    },
+    {
+      "id": "102",
+      "name": "Likith Mamidi",
+      "attendance": 82,
+      "marks": 78,
+      "pending_tasks": [],
+      "behavior": "Active and participative"
+    },
+    {
+      "id": "103",
+      "name": "Ananya Reddy",
+      "attendance": 91,
+      "marks": 88,
+      "pending_tasks": ["Chemistry Project"],
+      "behavior": "Consistent and focused"
+    },
+    {
+      "id": "104",
+      "name": "Karthik Verma",
+      "attendance": 74,
+      "marks": 65,
+      "pending_tasks": ["English Essay", "Biology Record"],
+      "behavior": "Distracted at times"
+    },
+    {
+      "id": "105",
+      "name": "Sneha Patel",
+      "attendance": 85,
+      "marks": 92,
+      "pending_tasks": [],
+      "behavior": "Excellent performance"
+    },
+    {
+      "id": "106",
+      "name": "Arjun Singh",
+      "attendance": 59,
+      "marks": 61,
+      "pending_tasks": ["Math Assignment", "Computer Lab"],
+      "behavior": "Needs improvement in focus"
+    },
+    {
+      "id": "107",
+      "name": "Meera Nair",
+      "attendance": 88,
+      "marks": 81,
+      "pending_tasks": ["History Presentation"],
+      "behavior": "Good engagement"
+    },
+    {
+      "id": "108",
+      "name": "Rohan Das",
+      "attendance": 70,
+      "marks": 69,
+      "pending_tasks": ["Physics Lab"],
+      "behavior": "Average participation"
+    },
+    {
+      "id": "109",
+      "name": "Priya Gupta",
+      "attendance": 95,
+      "marks": 94,
+      "pending_tasks": [],
+      "behavior": "Top performer"
+    },
+    {
+      "id": "110",
+      "name": "Vikram Rao",
+      "attendance": 66,
+      "marks": 73,
+      "pending_tasks": ["Chemistry Assignment"],
+      "behavior": "Irregular attendance"
+    }
+  ]
+}
