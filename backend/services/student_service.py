@@ -1,39 +1,68 @@
 import json
 import os
 
-def get_student_data():
+
+def _load_students():
     file_path = os.path.join(os.path.dirname(__file__), "../data/student_data.json")
-
     with open(file_path, "r") as f:
-        data = json.load(f)
+        return json.load(f)["students"]
 
-    return data["student"]
+
+def get_all_students():
+    return _load_students()
+
+
+def get_student_by_id(student_id):
+    if not student_id:
+        return None
+    for student in _load_students():
+        if student["id"] == str(student_id):
+            return student
+    return None
+
+
 def calculate_risk(student):
-    risk_score = 0
+    score = 0
+    attendance = student.get("attendance", 100)
+    marks = student.get("marks", 100)
+    pending = student.get("pending_tasks", [])
 
-    if student["attendance"] < 75:
-        risk_score += 1
-    if student["marks"] < 70:
-        risk_score += 1
-    if len(student["pending_tasks"]) > 0:
-        risk_score += 1
+    if attendance < 60:
+        score += 3
+    elif attendance < 75:
+        score += 2
+    elif attendance < 85:
+        score += 1
 
-    if risk_score == 0:
-        return "Low"
-    elif risk_score == 1:
+    if marks < 60:
+        score += 2
+    elif marks < 70:
+        score += 1
+
+    if len(pending) >= 3:
+        score += 2
+    elif len(pending) >= 1:
+        score += 1
+
+    if score >= 5:
+        return "High"
+    elif score >= 2:
         return "Medium"
     else:
-        return "High"    
-def get_student_by_id(student_id):
-    import json, os
+        return "Low"
 
-    file_path = os.path.join(os.path.dirname(__file__), "../data/student_data.json")
 
-    with open(file_path) as f:
-        data = json.load(f)
-
-    for student in data["students"]:
-        if student["id"] == student_id:
-            return student
-
-    return None        
+def get_all_students_with_risk():
+    students = get_all_students()
+    result = []
+    for s in students:
+        result.append({
+            "id": s["id"],
+            "name": s["name"],
+            "attendance": s["attendance"],
+            "marks": s["marks"],
+            "pending_tasks": s["pending_tasks"],
+            "behavior": s["behavior"],
+            "risk": calculate_risk(s)
+        })
+    return result

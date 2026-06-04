@@ -1,0 +1,93 @@
+{
+  "users": [
+    {
+      "id": "p101",
+      "name": "Mr. Sharma",
+      "email": "sharma@parent.com",
+      "password": "parent101",
+      "student_id": "101",
+      "student_name": "Rahul Sharma"
+    },
+    {
+      "id": "p102",
+      "name": "Mr. Mamidi",
+      "email": "mamidi@parent.com",
+      "password": "parent102",
+      "student_id": "102",
+      "student_name": "Likith Mamidi"
+    },
+    {
+      "id": "p103",
+      "name": "Mrs. Reddy",
+      "email": "reddy@parent.com",
+      "password": "parent103",
+      "student_id": "103",
+      "student_name": "Ananya Reddy"
+    },
+    {
+      "id": "p104",
+      "name": "Mr. Verma",
+      "email": "verma@parent.com",
+      "password": "parent104",
+      "student_id": "104",
+      "student_name": "Karthik Verma"
+    },
+    {
+      "id": "p105",
+      "name": "Mrs. Patel",
+      "email": "patel@parent.com",
+      "password": "parent105",
+      "student_id": "105",
+      "student_name": "Sneha Patel"
+    },
+    {
+      "id": "p106",
+      "name": "Mr. Singh",
+      "email": "singh@parent.com",
+      "password": "parent106",
+      "student_id": "106",
+      "student_name": "Arjun Singh"
+    },
+    {
+      "id": "p107",
+      "name": "Mrs. Nair",
+      "email": "nair@parent.com",
+      "password": "parent107",
+      "student_id": "107",
+      "student_name": "Meera Nair"
+    },
+    {
+      "id": "p108",
+      "name": "Mr. Das",
+      "email": "das@parent.com",
+      "password": "parent108",
+      "student_id": "108",
+      "student_name": "Rohan Das"
+    },
+    {
+      "id": "p109",
+      "name": "Mrs. Gupta",
+      "email": "gupta@parent.com",
+      "password": "parent109",
+      "student_id": "109",
+      "student_name": "Priya Gupta"
+    },
+    {
+      "id": "p110",
+      "name": "Mr. Rao",
+      "email": "rao@parent.com",
+      "password": "parent110",
+      "student_id": "110",
+      "student_name": "Vikram Rao"
+    },
+    {
+      "id": "sga001",
+      "name": "SGA Admin",
+      "email": "pen@school.com",
+      "password": "pen2026",
+      "student_id": null,
+      "student_name": null,
+      "role": "sga"
+    }
+  ]
+}
