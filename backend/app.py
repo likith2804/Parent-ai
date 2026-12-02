@@ -1,12 +1,12 @@
 from flask import Flask
 from flask_cors import CORS
+import os
 from routes.chat_routes import chat_bp
 from routes.auth_routes import auth_bp
 
 app = Flask(__name__)
-CORS(app, resources={r"/*": {"origins": "*"}},
-     supports_credentials=True)
-
+FRONTEND_URL = os.getenv("FRONTEND_URL", "*")
+CORS(app, resources={r"/*": {"origins": FRONTEND_URL}})
 app.register_blueprint(auth_bp)
 app.register_blueprint(chat_bp)
 

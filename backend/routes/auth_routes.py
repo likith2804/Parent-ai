@@ -7,7 +7,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-JWT_SECRET = os.getenv("JWT_SECRET", "parentai_secret_key_2024")
+JWT_SECRET = os.environ["JWT_SECRET"]
 auth_bp = Blueprint("auth", __name__)
 
 
